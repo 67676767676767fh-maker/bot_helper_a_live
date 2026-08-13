@@ -1,0 +1,6 @@
+{
+  "name": "Habit Tracker Telegram Bot",
+  "description": "Telegram Habit Tracker bot in Python using aiogram library with interactive web simulator and complete downloadable code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
